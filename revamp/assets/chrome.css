@@ -94,6 +94,15 @@ body:not(:has(.reference-slice)) .menu-toggle{display:none}
 .prose .article-visual figcaption{margin-top:10px;color:var(--color-muted);font-size:13px;line-height:1.5}
 .prose .article-visual-side{float:right;width:min(45%,348px);margin:4px 0 24px 28px}
 .prose .article-visual-clear{clear:both}
+.prose .article-visual-borderless img{border:0}
+.prose .article-icon-grid{--icon-columns:7;display:grid;grid-template-columns:repeat(var(--icon-columns),minmax(0,1fr));row-gap:8px;padding:0;list-style:none}
+.article-icon-grid li{display:grid;place-items:center;min-height:40px}
+@media(max-width:700px){.prose .article-icon-grid{--icon-columns:5}}
+@media(min-width:1360px){.prose .article-icon-grid{--icon-columns:14}}
+.article-icon-grid .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.article-icon-grid i{color:var(--color-accent);font-size:20px}
+.article-theme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-block:24px 32px}
+.prose .article-theme-grid img{display:block;width:100%;height:auto;margin:0;border-radius:8px}
 @media(max-width:700px){.prose .article-visual-side{float:none;width:min(100%,348px);margin:24px auto 32px}.prose .article-visual{margin-block:24px 32px}}
 
 /* Keep screenshots at or below their captured size for sharper text. */
